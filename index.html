@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Daily Tasks</title>
+  <link rel="stylesheet" href=" style.css">
+</head>
+<body>
+  <header>
+    <h1>My Daily Tasks</h1>
+    <p>Organize and track your daily tasks</p>
+  </header>
+  <main>
+    <section class="card">
+      <h2>Add New Task</h2>
+      <form class="task-form">
+        <label for="task-title">Task Title</label>
+        <input type="text" id="task-title" placeholder="Enter task title">
+        <label for="due-date">Due Date</label>
+        <input type="date" id="due-date">
+        <label for="priority">Priority</label>
+        <select id="priority">
+          <option>Low</option>
+          <option>Medium</option>
+          <option>High</option>
+        </select>
+        <button type="submit">Add Task</button>
+      </form>
+    </section>
+    <section class="filters">
+      <button>All</button>
+      <button>Active</button>
+      <button>Completed</button>
+    </section>
+    <section class="card">
+      <h2>My Tasks</h2>
+      <ul class="task-list">
+        <li>
+          <input type="checkbox">
+          <span class="title">Complete HTML assignment</span>
+          <span class="badge high">High</span>
+          <span>2026-12-28</span>
+          <button>Edit</button>
+          <button>Delete</button>
+        </li>
+        <li>
+          <input type="checkbox">
+          <span class="title">Watch CSS lecture</span>
+          <span class="badge medium">Medium</span>
+          <span>2026-12-29</span>
+          <button>Edit</button>
+          <button>Delete</button>
+        </li>
+        <li class="completed">
+          <input type="checkbox" checked>
+          <span class="title">Read JavaScript notes</span>
+          <span class="badge low">Low</span>
+          <span>2026-12-26</span>
+          <button>Edit</button>
+          <button>Delete</button>
+        </li>
+        <li>
+          <input type="checkbox">
+          <span class="title">Practice Git commands</span>
+          <span class="badge high">High</span>
+          <span>2026-12-30</span>
+          <button>Edit</button>
+          <button>Delete</button>
+        </li>
+        <li class="completed">
+          <input type="checkbox" checked>
+          <span class="title">Submit DigiSkills exercise</span>
+          <span class="badge medium">Medium</span>
+          <span>2026-12-25</span>
+          <button>Edit</button>
+          <button>Delete</button>
+        </li>
+      </ul>
+    </section>
+  </main>
+  <footer>
+    <p>My Daily Tasks - DigiSkills Exercise</p>
+  </footer>
+</body>
+</html>
